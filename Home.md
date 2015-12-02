@@ -1,5 +1,7 @@
 Welcome to the i2pd wiki!
 
+[![Build status](https://ci.appveyor.com/api/projects/status/458fhbki14gaplyj/branch/openssl-cmake?svg=true)](https://ci.appveyor.com/project/mlt/i2pd/branch/openssl-cmake)
+
 [Setup](https://github.com/PurpleI2P/i2pd/wiki/Setup)  
 [Development team](https://github.com/PurpleI2P/i2pd/wiki/Development-team)  
 [Partners](https://github.com/PurpleI2P/i2pd/wiki/Partners)  
